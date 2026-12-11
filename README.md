@@ -1,6 +1,7 @@
 # Seedance 2.0, 2.5 & 2 Mini ComfyUI Nodes
 
 > **Seedance 3.0 API (Seedance 3 API):** the [Seedance 3.0 API developer guide](https://github.com/Anil-matcha/Seedance-3-API) is the place to follow Seedance 3 access through [MuAPI](https://muapi.ai/seedance-3), which currently lists it as coming soon. Get a MuAPI key at [muapi.ai/access-keys](https://muapi.ai/access-keys). Seedance 3.0 Spicy has not been announced; Seedance 2.5 and 2 work today.
+> **Seedance 2.6 API:** Seedance 2.6 is available on [MuAPI](https://muapi.ai/seedance-2.6) (45-second takes, up to 70 references; join the waitlist for access). Follow the [Seedance-2.6-API](https://github.com/Anil-matcha/Seedance-2.6-API) guide, [seedance-2.6-mcp](https://github.com/Anil-matcha/seedance-2.6-mcp), [seedance-2.6-comfyui](https://github.com/Anil-matcha/seedance-2.6-comfyui) and [n8n-nodes-seedance26](https://github.com/Anil-matcha/n8n-nodes-seedance26). Seedance 2.5 and 2 work today with the same MuAPI key.
 
 > **Seedance 2.5 ComfyUI and Seedance 2.0 custom nodes** — generate ByteDance Seedance videos directly inside ComfyUI through the [muapi.ai](https://muapi.ai?utm_source=github&utm_medium=readme&utm_campaign=seedance2-comfyui) API.
 > This repository contains the Seedance 2.0 and Seedance 2 Mini nodes. For native **Seedance 2.5 ComfyUI** nodes, use the companion [seedance2.5-comfyui](https://github.com/Anil-matcha/seedance2.5-comfyui) pack.
